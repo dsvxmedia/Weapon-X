@@ -13,10 +13,9 @@ allowed to pass.
 
 ## Why
 
-Generation stopped being the bottleneck a while ago. Verification is: one 2026 analysis
-of AI-assisted development found code churn up 861%, the incident-to-PR ratio up 242.7%,
-and median review time up 441.5% — reviewers couldn't keep pace, so code started merging
-unread, and that became normal. That's the actual problem, not "can an agent write code."
+Generation stopped being the bottleneck a while ago. Verification is: when review can't
+keep pace with generated code, code starts merging unread, and that becomes normal. That's
+the actual problem, not "can an agent write code."
 
 Most "agent loops" make it worse by having the same agent that wrote the code decide if
 the code is good — which means they tend to praise mediocre output, since the context it
