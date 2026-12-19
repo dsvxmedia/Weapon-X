@@ -1,9 +1,6 @@
 # Weapon X
 
-A Claude Code challenge-loop: point it at your hardest task — software engineering,
-content/marketing, or open-ended research — and it plans, generates, verifies its own
-work with an independent skeptical evaluator, persists a full audit trail, and stops to
-hand control back to you rather than merging, deploying, or publishing anything itself.
+When a generated change is plausible but wrong, another look matters. Weapon-X explores an agent workflow in which proposal and evaluation have distinct contexts and the final release stays with a person. Point it at a task (software engineering, content or research) and it plans, generates, has a separate-context evaluator check the work, keeps an audit trail, and stops before merging, deploying or publishing anything.
 
 The core idea: the agent that writes never grades its own work. A separate evaluator,
 running in its own context with no visibility into the generator's reasoning, checks the
