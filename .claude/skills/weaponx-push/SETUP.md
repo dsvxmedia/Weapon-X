@@ -167,7 +167,7 @@ completely valid choice if you'd rather skip this section entirely).
 **One-time setup, ~15 minutes, plus a small recurring touch every 90 days:**
 
 1. **Create a second, dedicated GitHub account** (not your main one) — a spare email works,
-   e.g. a Gmail `+alias` (`you+approvals@gmail.com` still lands in your normal inbox, but
+   e.g. a Gmail `+alias` (`you+alias@gmail.com` still lands in your normal inbox, but
    reads as a different address to GitHub). This account holds a credential capable of
    approving deployments, kept fully isolated from your primary identity — if it ever
    leaks, it can only ever act on this one repo, never anything else you own.
